@@ -146,6 +146,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0125-valid-palindrome](https://github.com/SurajsMishra/Solutions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/SurajsMishra/Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/SurajsMishra/Solutions/tree/master/0344-reverse-string) |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/SurajsMishra/Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Sorting
 |  |
 | ------- |
@@ -161,6 +162,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/SurajsMishra/Solutions/tree/master/0643-maximum-average-subarray-i) |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/SurajsMishra/Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Bit Manipulation
 |  |
 | ------- |
