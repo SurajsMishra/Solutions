@@ -46,6 +46,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/SurajsMishra/Solutions/tree/master/0042-trapping-rain-water) |
 | [0064-minimum-path-sum](https://github.com/SurajsMishra/Solutions/tree/master/0064-minimum-path-sum) |
 | [0095-unique-binary-search-trees-ii](https://github.com/SurajsMishra/Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/SurajsMishra/Solutions/tree/master/0096-unique-binary-search-trees) |
@@ -95,6 +96,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0015-3sum](https://github.com/SurajsMishra/Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/SurajsMishra/Solutions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SurajsMishra/Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/SurajsMishra/Solutions/tree/master/0042-trapping-rain-water) |
 | [0064-minimum-path-sum](https://github.com/SurajsMishra/Solutions/tree/master/0064-minimum-path-sum) |
 | [0119-pascals-triangle-ii](https://github.com/SurajsMishra/Solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SurajsMishra/Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -115,6 +117,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0015-3sum](https://github.com/SurajsMishra/Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/SurajsMishra/Solutions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SurajsMishra/Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/SurajsMishra/Solutions/tree/master/0042-trapping-rain-water) |
 | [0086-partition-list](https://github.com/SurajsMishra/Solutions/tree/master/0086-partition-list) |
 | [0125-valid-palindrome](https://github.com/SurajsMishra/Solutions/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SurajsMishra/Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -129,6 +132,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/SurajsMishra/Solutions/tree/master/0042-trapping-rain-water) |
 | [0144-binary-tree-preorder-traversal](https://github.com/SurajsMishra/Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 ## Depth-First Search
 |  |
@@ -177,4 +181,8 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0177-nth-highest-salary](https://github.com/SurajsMishra/Solutions/tree/master/0177-nth-highest-salary) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/SurajsMishra/Solutions/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0182-duplicate-emails](https://github.com/SurajsMishra/Solutions/tree/master/0182-duplicate-emails) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/SurajsMishra/Solutions/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
