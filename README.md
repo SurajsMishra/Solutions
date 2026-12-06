@@ -98,6 +98,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SurajsMishra/Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/SurajsMishra/Solutions/tree/master/0042-trapping-rain-water) |
 | [0064-minimum-path-sum](https://github.com/SurajsMishra/Solutions/tree/master/0064-minimum-path-sum) |
+| [0075-sort-colors](https://github.com/SurajsMishra/Solutions/tree/master/0075-sort-colors) |
 | [0119-pascals-triangle-ii](https://github.com/SurajsMishra/Solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SurajsMishra/Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/SurajsMishra/Solutions/tree/master/0136-single-number) |
@@ -118,6 +119,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0016-3sum-closest](https://github.com/SurajsMishra/Solutions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SurajsMishra/Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/SurajsMishra/Solutions/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/SurajsMishra/Solutions/tree/master/0075-sort-colors) |
 | [0086-partition-list](https://github.com/SurajsMishra/Solutions/tree/master/0086-partition-list) |
 | [0125-valid-palindrome](https://github.com/SurajsMishra/Solutions/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SurajsMishra/Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -158,6 +160,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | ------- |
 | [0015-3sum](https://github.com/SurajsMishra/Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/SurajsMishra/Solutions/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/SurajsMishra/Solutions/tree/master/0075-sort-colors) |
 | [0242-valid-anagram](https://github.com/SurajsMishra/Solutions/tree/master/0242-valid-anagram) |
 | [0977-squares-of-a-sorted-array](https://github.com/SurajsMishra/Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Matrix
@@ -185,4 +188,12 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/SurajsMishra/Solutions/tree/master/0042-trapping-rain-water) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/SurajsMishra/Solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/SurajsMishra/Solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
