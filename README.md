@@ -63,6 +63,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0095-unique-binary-search-trees-ii](https://github.com/SurajsMishra/Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/SurajsMishra/Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0102-binary-tree-level-order-traversal](https://github.com/SurajsMishra/Solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SurajsMishra/Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0113-path-sum-ii](https://github.com/SurajsMishra/Solutions/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/SurajsMishra/Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 ## Binary Search Tree
@@ -77,6 +78,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0095-unique-binary-search-trees-ii](https://github.com/SurajsMishra/Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/SurajsMishra/Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0102-binary-tree-level-order-traversal](https://github.com/SurajsMishra/Solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SurajsMishra/Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0113-path-sum-ii](https://github.com/SurajsMishra/Solutions/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/SurajsMishra/Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 ## Math
@@ -100,6 +102,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0042-trapping-rain-water](https://github.com/SurajsMishra/Solutions/tree/master/0042-trapping-rain-water) |
 | [0064-minimum-path-sum](https://github.com/SurajsMishra/Solutions/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/SurajsMishra/Solutions/tree/master/0075-sort-colors) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SurajsMishra/Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0119-pascals-triangle-ii](https://github.com/SurajsMishra/Solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SurajsMishra/Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/SurajsMishra/Solutions/tree/master/0136-single-number) |
@@ -151,6 +154,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/SurajsMishra/Solutions/tree/master/0001-two-sum) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SurajsMishra/Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0205-isomorphic-strings](https://github.com/SurajsMishra/Solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/SurajsMishra/Solutions/tree/master/0242-valid-anagram) |
 ## String
@@ -211,4 +215,8 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/SurajsMishra/Solutions/tree/master/0234-palindrome-linked-list) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SurajsMishra/Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 <!---LeetCode Topics End-->
