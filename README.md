@@ -92,6 +92,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/SurajsMishra/Solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0130-surrounded-regions](https://github.com/SurajsMishra/Solutions/tree/master/0130-surrounded-regions) |
 ## Array
 |  |
 | ------- |
@@ -107,6 +108,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0119-pascals-triangle-ii](https://github.com/SurajsMishra/Solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SurajsMishra/Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/SurajsMishra/Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0130-surrounded-regions](https://github.com/SurajsMishra/Solutions/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/SurajsMishra/Solutions/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SurajsMishra/Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/SurajsMishra/Solutions/tree/master/0189-rotate-array) |
@@ -152,6 +154,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 |  |
 | ------- |
 | [0113-path-sum-ii](https://github.com/SurajsMishra/Solutions/tree/master/0113-path-sum-ii) |
+| [0130-surrounded-regions](https://github.com/SurajsMishra/Solutions/tree/master/0130-surrounded-regions) |
 | [0144-binary-tree-preorder-traversal](https://github.com/SurajsMishra/Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 ## Hash Table
 |  |
@@ -181,6 +184,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/SurajsMishra/Solutions/tree/master/0064-minimum-path-sum) |
+| [0130-surrounded-regions](https://github.com/SurajsMishra/Solutions/tree/master/0130-surrounded-regions) |
 ## Sliding Window
 |  |
 | ------- |
@@ -224,4 +228,8 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SurajsMishra/Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+## Union-Find
+|  |
+| ------- |
+| [0130-surrounded-regions](https://github.com/SurajsMishra/Solutions/tree/master/0130-surrounded-regions) |
 <!---LeetCode Topics End-->
