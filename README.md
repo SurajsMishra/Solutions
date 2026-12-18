@@ -163,6 +163,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SurajsMishra/Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0205-isomorphic-strings](https://github.com/SurajsMishra/Solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/SurajsMishra/Solutions/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/SurajsMishra/Solutions/tree/master/0387-first-unique-character-in-a-string) |
 ## String
 |  |
 | ------- |
@@ -171,6 +172,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0205-isomorphic-strings](https://github.com/SurajsMishra/Solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/SurajsMishra/Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/SurajsMishra/Solutions/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/SurajsMishra/Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/SurajsMishra/Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Sorting
 |  |
@@ -232,4 +234,12 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/SurajsMishra/Solutions/tree/master/0130-surrounded-regions) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/SurajsMishra/Solutions/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/SurajsMishra/Solutions/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
