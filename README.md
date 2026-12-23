@@ -144,6 +144,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 |  |
 | ------- |
 | [0086-partition-list](https://github.com/SurajsMishra/Solutions/tree/master/0086-partition-list) |
+| [0147-insertion-sort-list](https://github.com/SurajsMishra/Solutions/tree/master/0147-insertion-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/SurajsMishra/Solutions/tree/master/0234-palindrome-linked-list) |
 ## Stack
 |  |
@@ -182,6 +183,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0015-3sum](https://github.com/SurajsMishra/Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/SurajsMishra/Solutions/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/SurajsMishra/Solutions/tree/master/0075-sort-colors) |
+| [0147-insertion-sort-list](https://github.com/SurajsMishra/Solutions/tree/master/0147-insertion-sort-list) |
 | [0242-valid-anagram](https://github.com/SurajsMishra/Solutions/tree/master/0242-valid-anagram) |
 | [0977-squares-of-a-sorted-array](https://github.com/SurajsMishra/Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Matrix
