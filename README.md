@@ -88,6 +88,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0009-palindrome-number](https://github.com/SurajsMishra/Solutions/tree/master/0009-palindrome-number) |
 | [0096-unique-binary-search-trees](https://github.com/SurajsMishra/Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/SurajsMishra/Solutions/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/SurajsMishra/Solutions/tree/master/0202-happy-number) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -136,6 +137,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0165-compare-version-numbers](https://github.com/SurajsMishra/Solutions/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SurajsMishra/Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/SurajsMishra/Solutions/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/SurajsMishra/Solutions/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/SurajsMishra/Solutions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/SurajsMishra/Solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/SurajsMishra/Solutions/tree/master/0344-reverse-string) |
@@ -163,6 +165,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | ------- |
 | [0001-two-sum](https://github.com/SurajsMishra/Solutions/tree/master/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SurajsMishra/Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0202-happy-number](https://github.com/SurajsMishra/Solutions/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/SurajsMishra/Solutions/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/SurajsMishra/Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/SurajsMishra/Solutions/tree/master/0242-valid-anagram) |
@@ -251,4 +254,8 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/SurajsMishra/Solutions/tree/master/0387-first-unique-character-in-a-string) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/SurajsMishra/Solutions/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
