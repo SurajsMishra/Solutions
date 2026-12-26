@@ -169,6 +169,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0205-isomorphic-strings](https://github.com/SurajsMishra/Solutions/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/SurajsMishra/Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/SurajsMishra/Solutions/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/SurajsMishra/Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/SurajsMishra/Solutions/tree/master/0387-first-unique-character-in-a-string) |
 ## String
 |  |
@@ -178,6 +179,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0205-isomorphic-strings](https://github.com/SurajsMishra/Solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/SurajsMishra/Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/SurajsMishra/Solutions/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/SurajsMishra/Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/SurajsMishra/Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/SurajsMishra/Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Sorting
@@ -253,6 +255,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/SurajsMishra/Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/SurajsMishra/Solutions/tree/master/0387-first-unique-character-in-a-string) |
 ## Floyd's Cycle Finding Algorithm
 |  |
