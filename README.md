@@ -53,6 +53,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0119-pascals-triangle-ii](https://github.com/SurajsMishra/Solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SurajsMishra/Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/SurajsMishra/Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0264-ugly-number-ii](https://github.com/SurajsMishra/Solutions/tree/master/0264-ugly-number-ii) |
 ## Backtracking
 |  |
 | ------- |
@@ -89,6 +90,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0096-unique-binary-search-trees](https://github.com/SurajsMishra/Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/SurajsMishra/Solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/SurajsMishra/Solutions/tree/master/0202-happy-number) |
+| [0264-ugly-number-ii](https://github.com/SurajsMishra/Solutions/tree/master/0264-ugly-number-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -169,6 +171,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0205-isomorphic-strings](https://github.com/SurajsMishra/Solutions/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/SurajsMishra/Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/SurajsMishra/Solutions/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/SurajsMishra/Solutions/tree/master/0264-ugly-number-ii) |
 | [0383-ransom-note](https://github.com/SurajsMishra/Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/SurajsMishra/Solutions/tree/master/0387-first-unique-character-in-a-string) |
 ## String
@@ -262,4 +265,8 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/SurajsMishra/Solutions/tree/master/0202-happy-number) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0264-ugly-number-ii](https://github.com/SurajsMishra/Solutions/tree/master/0264-ugly-number-ii) |
 <!---LeetCode Topics End-->
