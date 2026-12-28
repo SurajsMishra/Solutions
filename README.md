@@ -148,6 +148,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 |  |
 | ------- |
 | [0086-partition-list](https://github.com/SurajsMishra/Solutions/tree/master/0086-partition-list) |
+| [0146-lru-cache](https://github.com/SurajsMishra/Solutions/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/SurajsMishra/Solutions/tree/master/0147-insertion-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/SurajsMishra/Solutions/tree/master/0234-palindrome-linked-list) |
 ## Stack
@@ -167,6 +168,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | ------- |
 | [0001-two-sum](https://github.com/SurajsMishra/Solutions/tree/master/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SurajsMishra/Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0146-lru-cache](https://github.com/SurajsMishra/Solutions/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/SurajsMishra/Solutions/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/SurajsMishra/Solutions/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/SurajsMishra/Solutions/tree/master/0219-contains-duplicate-ii) |
@@ -269,4 +271,12 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/SurajsMishra/Solutions/tree/master/0264-ugly-number-ii) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/SurajsMishra/Solutions/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/SurajsMishra/Solutions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
