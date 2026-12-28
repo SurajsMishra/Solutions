@@ -225,6 +225,7 @@ All solutions are written with a focus on clarity, efficiency, and proper logic 
 | [0197-rising-temperature](https://github.com/SurajsMishra/Solutions/tree/master/0197-rising-temperature) |
 | [0511-game-play-analysis-i](https://github.com/SurajsMishra/Solutions/tree/master/0511-game-play-analysis-i) |
 | [0584-find-customer-referee](https://github.com/SurajsMishra/Solutions/tree/master/0584-find-customer-referee) |
+| [0585-investments-in-2016](https://github.com/SurajsMishra/Solutions/tree/master/0585-investments-in-2016) |
 ## Monotonic Stack
 |  |
 | ------- |
